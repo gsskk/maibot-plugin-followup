@@ -4,7 +4,7 @@
 插件做什么、各配置项的含义见 `README.md`。
 
 > 已核对 MaiBot 1.3.15–1.3.17 和 1.5.0 的消息钩子与提及触发逻辑，并在 SDK 2.16.0、2.19.0 和 2.24.0 下运行测试。
-> 插件 manifest 声明兼容 MaiBot 1.3.13–1.5.0、SDK 2.16.0–2.24.0。
+> 插件 manifest 声明兼容 MaiBot 1.3.13–1.5.99、SDK 2.16.0–2.24.99。
 
 ## 1. 它在 MaiBot 里的位置
 
@@ -31,7 +31,7 @@ bot 发言 ──▶ send_service.after_send(OBSERVE)──▶ followup_window:�
 
 | 项目 | 要求 |
 |---|---|
-| MaiBot | 1.3.13–1.5.0,已能在 QQ 群里正常聊天 |
+| MaiBot | 1.3.13–1.5.99,已能在 QQ 群里正常聊天 |
 | 提及必回 | `chat.reply_timing.mentioned_bot_reply = true`(默认)。关掉后被标记的追问只会缩短防抖,不再强制进 Planner |
 | focus_mode | 关闭。开启时宿主本就逐条处理,插件无意义但无害 |
 
@@ -176,7 +176,7 @@ grep '\[followup\] 已加载' /path/to/MaiBot/logs/<当天日志>   # 版本号�
 
 | 现象 | 原因与处理 |
 |---|---|
-| 没有 `[followup] 已加载` 这一行 | 目录没放对(应为 `plugins/followup_window/_manifest.json`,注意第 3 节的 `/.`);或宿主日志里有该插件的 manifest / 配置错误(MaiBot 不在 1.3.13–1.5.0 或 SDK 不在 2.16.0–2.24.0 时 manifest 校验不通过) |
+| 没有 `[followup] 已加载` 这一行 | 目录没放对(应为 `plugins/followup_window/_manifest.json`,注意第 3 节的 `/.`);或宿主日志里有该插件的 manifest / 配置错误(MaiBot 不在 1.3.13–1.5.99 或 SDK 不在 2.16.0–2.24.99 时 manifest 校验不通过) |
 | 有 `已加载 … enabled=False`,@ 了也不开窗 | 插件没启用,见第 4 节 |
 | @ 了不开窗,也没有任何 `[followup]` 日志 | 该群不在范围内(看 `scope_mode` 与 `groups`);或是私聊(私聊不设门控,插件不处理) |
 | 有 `标记提及`,宿主却没有强制触发 | 检查 `mentioned_bot_reply` 是否为 true;再看宿主日志是否有该钩子的超时 / 熔断记录 |

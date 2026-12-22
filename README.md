@@ -20,7 +20,7 @@ MaiBot 群聊跟进窗口插件：有人 **@ 麦麦**或**引用回复麦麦**�
 
 ## 安装
 
-> 环境要求：MaiBot 1.3.13–1.5.0、`maibot-plugin-sdk` 2.16.0–2.24.0，无额外依赖。
+> 环境要求：MaiBot 1.3.13–1.5.99、`maibot-plugin-sdk` 2.16.0–2.24.99，无额外依赖。
 
 1. **插件市场（推荐）**：在 MaiBot WebUI「插件扩展」中搜索 **麦麦留步**（或 `gsskk.followup-window`）安装。
 2. **手动安装**：将本仓库克隆到 MaiBot 的 `plugins/followup_window` 目录：
