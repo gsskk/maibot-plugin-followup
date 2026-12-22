@@ -1,9 +1,10 @@
 [project]
 name = "maibot-plugin-followup"
-version = "0.3.2"
+version = "0.3.3"
 description = "MaiBot plugin: after someone @-mentions the bot, treat their follow-ups as mentions for a while"
 requires-python = ">=3.12"
-license = { text = "MIT" }
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 
 [project.optional-dependencies]
 dev = [

@@ -1,5 +1,7 @@
 # 麦麦留步 (followup_window)
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 MaiBot 群聊跟进窗口插件：有人 **@ 麦麦**或**引用回复麦麦**后，给这个人开一个短期的跟进窗口。窗口期内，他后续不带 @ 的追问也会被当作「提到了麦麦」直接送进 Planner，由模型自主决定是否回复；群内其他人的闲聊不受影响。
 
 ## 解决什么问题
@@ -55,3 +57,9 @@ max_active_seconds = 120    # 等于 window_seconds 时表示不续期
 ## 部署验证与故障排查
 
 详细的宿主链路说明、运行日志格式对照、验收清单与常见问题排查，请参见 [DEPLOY.md](DEPLOY.md)。
+
+## 许可证
+
+自 0.3.3 起，本项目采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。除 Anthropic 及许可证第 2 条定义的其他排除方外，使用者可按协议使用、修改、分发和商用。再分发和衍生作品须保留第 2 条的限制。
+
+此前按 MIT 许可证发布的版本继续适用原许可。

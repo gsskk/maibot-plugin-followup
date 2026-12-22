@@ -2,6 +2,7 @@
 
 import json
 import re
+import tomllib
 
 from tests.conftest import PLUGIN_DIR
 
@@ -40,7 +41,11 @@ def test_repository_root_has_required_official_files():
     assert (PLUGIN_DIR / "plugin.py").is_file()
     license_file = PLUGIN_DIR / "LICENSE"
     assert license_file.is_file()
-    assert "MIT License" in license_file.read_text(encoding="utf-8")
+    license_id = "LicenseRef-MITNC-1.0"
+    assert f"SPDX-License-Identifier: {license_id}" in license_file.read_text(encoding="utf-8").splitlines()
+    assert _manifest()["license"] == license_id
+    project = tomllib.loads((PLUGIN_DIR / "pyproject.toml").read_text(encoding="utf-8"))["project"]
+    assert project["license"] == license_id
 
 
 def test_manifest_versions_pass_market_validation():

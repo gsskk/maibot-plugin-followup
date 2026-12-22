@@ -1,14 +1,14 @@
 {
   "manifest_version": 2,
   "id": "gsskk.followup-window",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "name": "麦麦留步",
   "description": "群里被 @ 或被引用回复后给这个人开一个跟进窗口,窗口里他不带 @ 的追问会被当作提到了 bot,一定进入 Planner;别人的闲聊照常走门控。",
   "author": {
     "name": "gsskk",
     "url": "https://github.com/gsskk"
   },
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "urls": {
     "repository": "https://github.com/gsskk/maibot-plugin-followup"
   },
